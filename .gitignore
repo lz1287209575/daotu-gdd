@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# WorkBuddy internal (不要提交到 Git)
+.workbuddy/
+
+# 归档文件（源文件已在项目中）
+归档.zip
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# UE5 / Godot
+DerivedData/
+Intermediate/
+Binary/
+Build/
+.caches/
+.gr_cache/
